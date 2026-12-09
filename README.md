@@ -1,6 +1,6 @@
 ## **Multi Layer Perceptron**
 
-A project about building a perceptron with one hidden layer for the iris dataset using only the NumPy library
+A project about building a perceptron with one hidden layer for the Iris dataset using the NumPy library
 (with Pandas and matplotlib for data preparation and visualisation)
 
 This involves
